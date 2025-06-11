@@ -16,7 +16,7 @@
 
 - ⚡ Fun fact **Always 🧙‍♂️**
 
-- 👨‍💻 More at [LinkedIn - Vitor Lougon](https://www.linkedin.com/in/vitor-oliveira-lougon-376b38220/)
+- 👨‍💻 More at [LinkedIn - Vitor Lougon](https://www.linkedin.com/in/vitor-lougon-376b38220/)
 
 <hr />
 
