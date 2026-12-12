@@ -4,7 +4,7 @@
 
 <hr />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=LougonVitoro&color=yellow" alt="Profile views" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=LougonVitor&color=yellow" alt="Profile views" /> </p>
 
 - 🔥 Developer and technology enthusiast
 
